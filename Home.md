@@ -57,4 +57,33 @@ Select Site-to-Site and Continue.
 
 ![image](https://user-images.githubusercontent.com/130278228/230765330-bda25fc5-916c-4976-8199-8d822fcb612f.png)
 
+On Network Configuration page. Give this network-setup a name, totally up to you.
+
+Under Add Connector, the name you give here will be name of the site-to-site VPN connection instance in CloudConnexa, not super critical but at least make some what self-explanatory. Now select a region that is closest to your home router. Click Next when done.
+
+![image](https://user-images.githubusercontent.com/130278228/230765375-cec2ea4b-caa0-462a-95ec-714f5fe36f18.png)
+
+On Deploy Network Connector page. In the drop down list, find _OpenVPN Compatible Router: pfSense_
+
+Download the OVPN Profile file to your desktop. We will need to read the file content later.
+
+Click on the _Read how to use .ovpn profile.._ This will contain a step by step guide, to creating a site-to-site OpenVPN connection from your home router to CloudConnexa. Read the caution notes below before continuing with the step by step guide. 
+
+https://openvpn.net/cloud-docs/owner/routers/router-user-guides/using-cloudconnexa-profile-to-configure-pfsense.html
+
+Once everything is all complete, jump back to this page and click on Next. 
+
+
+***
+
+## Caution
+
+As of 2023.04.01, the default OVPN file you download will use **AES-256-CBC** Encryption Algorithm. When you are following the guide, the section where you need to set the **Encryption Algorithm**. Ensure you select **AES-256-CBC (256bit key, 128 bit block)** . The guide shows you to select AES-256-GCM, this is a mismatch to the encryption method in the OVPN file, thus will prevent the VPN connection from connecting successfully. 
+
+Ensure on your pfSense router, under, Status > OpenVPN, the newly created VPN connection status is UP. If the status is DOWN, troubleshoot this and get the status UP before continuing to the next step. CloudConnexa will register your router's details even if the status is DOWN, but it will do you no good. 
+
+
+***
+
+
 
