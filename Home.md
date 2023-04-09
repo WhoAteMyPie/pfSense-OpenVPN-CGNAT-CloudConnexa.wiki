@@ -17,7 +17,7 @@ As of 2023.04.09, CloudConnexa service is free, likely only for personal use, an
 
 ***
 
-### Implementation Summary
+### Summary
 
 ![image](https://user-images.githubusercontent.com/130278228/230764369-4c629122-c5be-4e84-b5db-c10a5221b8e1.png)
 
@@ -26,4 +26,35 @@ As of 2023.04.09, CloudConnexa service is free, likely only for personal use, an
 3. Establish site-to-site VPN connection from our home router to CloudConnexa.
 4. Add new VPN connection profile to our mobile devices
 
+
 ***
+
+### 1. Create an CloudConnexa account.
+
+Go to [OpenVPN.net](https://openvpn.net/) , select Get started.
+
+![image](https://user-images.githubusercontent.com/130278228/230764775-a7fd0c53-d2ac-4db2-83fe-954985757d99.png)
+
+On the registration page, enter your desired details and Sign Up.
+
+![image](https://user-images.githubusercontent.com/130278228/230764817-21429d97-acdc-4928-8693-3c8fc950d504.png)
+
+On Where you like to go page, select CloudConnexa
+
+![image](https://user-images.githubusercontent.com/130278228/230764883-71a07250-4a39-4e1a-bcfd-b24793e41c7e.png)
+
+On Just a few more details page, enter your desired details and Continue.
+
+![image](https://user-images.githubusercontent.com/130278228/230764937-3bdc9e30-20c9-4910-8897-8f4657c95291.png)
+
+On Create your wide-area-private cloud (WPC) page, the name you enter here will be the name of the url/server that your mobile devices will connect to, click create when done.
+
+![image](https://user-images.githubusercontent.com/130278228/230765018-9457a19f-ffc3-440d-9ed2-ab10a774d2c1.png)
+
+You are now in CloudConnexa main dashboard, on the side bar, go to Networks > Networks, and you should land on Select Network Scenario page, as below.
+
+Select Site-to-Site and Continue.
+
+![image](https://user-images.githubusercontent.com/130278228/230765330-bda25fc5-916c-4976-8199-8d822fcb612f.png)
+
+
