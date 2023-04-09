@@ -107,19 +107,26 @@ On your mobile device. Launch OpenVPN app, click on the [+] symbol to add a new 
 
 Ensure you are under the URL section. Enter your CloudConnexa WPC name with the suffix .openvpn.com into the url section and click Next.
 
-You will now be prompted to sign into CloudConnex. Enter your CloudConnex credential and continue. 
+You will now be prompted to sign into CloudConnex. Enter your CloudConnex credential and continue with the login wizard.
+
+Incase you need more guidance on this step. Log into CloudConnexa dashboard, go to Documentation > Get Connected
+
+![image](https://user-images.githubusercontent.com/130278228/230768058-c88584b5-64cb-4699-bc68-9711100d105a.png)
+
 
 Now for testing, turn off your wifi and ensure LTE data connection is enabled. Try VPN into your home router/network.
 
-Troubleshooting. 
+***
+
+### Troubleshooting
 
 With CloudConnex's guide on the site-to-site VPN in pfSense. I think there were a couple assumptions that have not been noted, or may not had been obvious for some.
 
 a. You are setting up OpenVPN for the first time. Thus Port 1194 is free. If you have already setup OpenVPN in the past with some online tutorial, there is a good chance port 1194 is already used. Update your old VPN config to a different port, maybe 1195.
 
-b. You did not link the VPN connection to an interface. If you have previously linked your old VPN to an interface in pfSense. You may need to update that interface to the new VPN connection.
+b. You have not mapped your old VPN connection to an interface. If you have previously mapped your old VPN to an interface in pfSense. You may need to update that interface to the new VPN connection.
 
-c. If you did link the VPN connection to an interface. Chances are, you may also have some firewall rules, it may be worth well to double check those rules or tighten them if need.
+c. If you have mapped the VPN connection to an interface. Chances are, you may also have some firewall rules for that interface. Tt may be worth well to double check those rules.
 
 
 
