@@ -85,5 +85,20 @@ Ensure on your pfSense router, under, Status > OpenVPN, the newly created VPN co
 
 ***
 
+Once you are on Configuring Routing from your site page, click Next
+
+![image](https://user-images.githubusercontent.com/130278228/230766256-86e6059a-196d-4f2e-bfa4-239e31a03a2a.png)
+
+On Add Application page. Im not sure how these details may relate to our setup, however, I have enter some random simple app name and domain name. Click Add when done, then click Next.
+
+![image](https://user-images.githubusercontent.com/130278228/230766272-b9b168a7-4714-4285-ae6f-181313ad759a.png)
+
+On Add Routes and IP Services. Under Add Route. This is important! This is the home network / ip you want to access remotely. Click Create when done. Then scroll all the way down to the end of the page and click Next.
+
+![image](https://user-images.githubusercontent.com/130278228/230766346-90c5e30c-1bfe-4531-aee8-4bbc06da8d7e.png)
+
+On Configure Access Group page, click Finish.
+
+![image](https://user-images.githubusercontent.com/130278228/230766778-3c0ff286-9a33-4827-874f-db22233f2a2d.png)
 
 
