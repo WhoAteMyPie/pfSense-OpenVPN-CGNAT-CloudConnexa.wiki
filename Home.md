@@ -101,4 +101,28 @@ On Configure Access Group page, click Finish.
 
 ![image](https://user-images.githubusercontent.com/130278228/230766778-3c0ff286-9a33-4827-874f-db22233f2a2d.png)
 
+### 4. Add new VPN connection profile to our mobile devices
+
+On your mobile device. Launch OpenVPN app, click on the [+] symbol to add a new VPN profile.
+
+Ensure you are under the URL section. Enter your CloudConnexa WPC name with the suffix .openvpn.com into the url section and click Next.
+
+You will now be prompted to sign into CloudConnex. Enter your CloudConnex credential and continue. 
+
+Now for testing, turn off your wifi and ensure LTE data connection is enabled. Try VPN into your home router/network.
+
+Troubleshooting. 
+
+With CloudConnex's guide on the site-to-site VPN in pfSense. I think there were a couple assumptions that have not been noted, or may not had been obvious for some.
+
+a. You are setting up OpenVPN for the first time. Thus Port 1194 is free. If you have already setup OpenVPN in the past with some online tutorial, there is a good chance port 1194 is already used. Update your old VPN config to a different port, maybe 1195.
+
+b. You did not link the VPN connection to an interface. If you have previously linked your old VPN to an interface in pfSense. You may need to update that interface to the new VPN connection.
+
+c. If you did link the VPN connection to an interface. Chances are, you may also have some firewall rules, it may be worth well to double check those rules or tighten them if need.
+
+
+
+
+
 
