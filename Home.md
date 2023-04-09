@@ -126,8 +126,9 @@ a. You are setting up OpenVPN for the first time. Thus Port 1194 is free. If you
 
 b. You have not mapped your old VPN connection to an interface. If you have previously mapped your old VPN to an interface in pfSense. You may need to update that interface to the new VPN connection.
 
-c. If you have mapped the VPN connection to an interface. Chances are, you may also have some firewall rules for that interface. Tt may be worth well to double check those rules.
+c. If you have mapped the VPN connection to an interface. Chances are, you may also have some firewall rules for that interface. It may be worth well to double check those rules.
 
+As noted earlier. As of 2023.04.01, the default OVPN profile you download from CloudConnexa, uses **AES-256-CBC** Encryption Algorithm, not AES-256-GCM as shown in the step by step guide. Thus your OpenVPN client configuration should match the Encryption Algorithm in the OVPN file.
 
 
 
