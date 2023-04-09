@@ -13,3 +13,10 @@ This implmentation will use CloudConnexa to act as the external server, we will 
 CloudConnexa is a cloud based network service. Instead of creating a VPS in AWS/Azure/Other, and installing OpenVPN and performing varies complicated configurations, CloudConnexa provides a fairly easy to use network service that you can connect directly to, and manage all the setup in their dashboard. Thus no VPS to manage or complicated OS configurations.
 
 As of 2023.04.09, CloudConnexa service is free, likely only for personal use, and for 3 or less active connections.
+
+
+***
+
+![image](https://user-images.githubusercontent.com/130278228/230764369-4c629122-c5be-4e84-b5db-c10a5221b8e1.png)
+
+
