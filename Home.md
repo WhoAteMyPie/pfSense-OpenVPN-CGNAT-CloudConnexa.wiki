@@ -21,8 +21,6 @@ As of 2023.04.09, CloudConnexa service is free, likely only for personal use, an
 
 ![image](https://user-images.githubusercontent.com/130278228/230764369-4c629122-c5be-4e84-b5db-c10a5221b8e1.png)
 
-### Implementation Steps
-
 1. Create an CloudConnexa account.
 2. Obtain site-to-site VPN configuration from CloudConnexa.
 3. Establish site-to-site VPN connection from our home router to CloudConnexa.
