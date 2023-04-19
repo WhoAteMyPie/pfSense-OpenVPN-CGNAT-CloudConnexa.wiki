@@ -4,16 +4,12 @@
 
 **What will this do?**
 
-> Allow pfSense user to OpenVPN into their network that is behind CGNAT (Carrier Grade Network Address Translation)
-
-**Who is it for?**
-
-> pfSense users behind CGNAT
+> Allow pfSense users, who are behind CGNAT (Carrier Grade Network Address Translation), to OpenVPN into their network.
 
 **What will I need?**
 
 > pfSense Router<br>
-> pfSense CloudConnexa cloud service
+> pfSense CloudConnexa cloud service account
 
 **Overview**
 
