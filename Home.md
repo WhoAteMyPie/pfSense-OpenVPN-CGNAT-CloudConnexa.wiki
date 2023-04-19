@@ -21,7 +21,7 @@
 
 ***
 
-![image](https://user-images.githubusercontent.com/130278228/230764369-4c629122-c5be-4e84-b5db-c10a5221b8e1.png)
+<p align="center" width="100%"><img width="70%" src="https://user-images.githubusercontent.com/130278228/230764369-4c629122-c5be-4e84-b5db-c10a5221b8e1.png"></p>
 
 ***
 
@@ -29,33 +29,38 @@
 
 > Go to [OpenVPN.net](https://openvpn.net/) , select Get started.
 
-![image](https://user-images.githubusercontent.com/130278228/230764775-a7fd0c53-d2ac-4db2-83fe-954985757d99.png)
+<p align="center" width="100%"><img width="70%" src="https://user-images.githubusercontent.com/130278228/230764775-a7fd0c53-d2ac-4db2-83fe-954985757d99.png"></p>
 
 > On the registration page, enter your desired details and Sign Up.
 
-![image](https://user-images.githubusercontent.com/130278228/230764817-21429d97-acdc-4928-8693-3c8fc950d504.png)
+<p align="center" width="100%"><img width="70%" src="https://user-images.githubusercontent.com/130278228/230764817-21429d97-acdc-4928-8693-3c8fc950d504.png"></p>
 
 > On Where you like to go page, select CloudConnexa
 
-![image](https://user-images.githubusercontent.com/130278228/230764883-71a07250-4a39-4e1a-bcfd-b24793e41c7e.png)
+<p align="center" width="100%"><img width="70%" src="https://user-images.githubusercontent.com/130278228/230764883-71a07250-4a39-4e1a-bcfd-b24793e41c7e.png"></p>
+
 
 > On Just a few more details page, enter your desired details and Continue.
 
-![image](https://user-images.githubusercontent.com/130278228/230764937-3bdc9e30-20c9-4910-8897-8f4657c95291.png)
+<p align="center" width="100%"><img width="70%" src="https://user-images.githubusercontent.com/130278228/230764937-3bdc9e30-20c9-4910-8897-8f4657c95291.png"></p>
+
 
 > On Create your wide-area-private cloud (WPC) page, the name you enter here will be the name of the url/server that your mobile devices will connect to, click create when done.
 
-![image](https://user-images.githubusercontent.com/130278228/230765018-9457a19f-ffc3-440d-9ed2-ab10a774d2c1.png)
+<p align="center" width="100%"><img width="70%" src="https://user-images.githubusercontent.com/130278228/230765018-9457a19f-ffc3-440d-9ed2-ab10a774d2c1.png"></p>
+
 
 > You are now in CloudConnexa main dashboard, on the side bar, go to Networks > Networks, and you should land on Select Network Scenario page, as below.
 > Select Site-to-Site and Continue.
 
-![image](https://user-images.githubusercontent.com/130278228/230765330-bda25fc5-916c-4976-8199-8d822fcb612f.png)
+<p align="center" width="100%"><img width="70%" src="https://user-images.githubusercontent.com/130278228/230765330-bda25fc5-916c-4976-8199-8d822fcb612f.png"></p>
+
 
 > On Network Configuration page. Give this network-setup a name, totally up to you.
 > Under Add Connector, the name you give here will be name of the site-to-site VPN connection instance in CloudConnexa, not super critical but at least make some what self-explanatory. Now select a region that is closest to your home router. Click Next when done.
 
-![image](https://user-images.githubusercontent.com/130278228/230765375-cec2ea4b-caa0-462a-95ec-714f5fe36f18.png)
+<p align="center" width="100%"><img width="70%" src="https://user-images.githubusercontent.com/130278228/230765375-cec2ea4b-caa0-462a-95ec-714f5fe36f18.png"></p>
+
 
 > On Deploy Network Connector page. In the drop down list, find _OpenVPN Compatible Router: pfSense_
 > Download the OVPN Profile file to your desktop. We will need to read the file content later.
@@ -79,19 +84,23 @@
 
 > Once you are on Configuring Routing from your site page, click Next
 
-![image](https://user-images.githubusercontent.com/130278228/230766256-86e6059a-196d-4f2e-bfa4-239e31a03a2a.png)
+<p align="center" width="100%"><img width="70%" src="https://user-images.githubusercontent.com/130278228/230766256-86e6059a-196d-4f2e-bfa4-239e31a03a2a.png"></p>
+
 
 > On Add Application page. Im not sure how these details may relate to our setup, however, I have enter some random simple app name and domain name. Click Add when done, then click Next.
 
-![image](https://user-images.githubusercontent.com/130278228/230766272-b9b168a7-4714-4285-ae6f-181313ad759a.png)
+<p align="center" width="100%"><img width="70%" src="https://user-images.githubusercontent.com/130278228/230766272-b9b168a7-4714-4285-ae6f-181313ad759a.png"></p>
+
 
 > On Add Routes and IP Services. Under Add Route. This is important! This is the home network / ip you want to access remotely. Click Create when done. > Then scroll all the way down to the end of the page and click Next.
 
-![image](https://user-images.githubusercontent.com/130278228/230766346-90c5e30c-1bfe-4531-aee8-4bbc06da8d7e.png)
+<p align="center" width="100%"><img width="70%" src="https://user-images.githubusercontent.com/130278228/230766346-90c5e30c-1bfe-4531-aee8-4bbc06da8d7e.png"></p>
+
 
 > On Configure Access Group page, click Finish.
 
-![image](https://user-images.githubusercontent.com/130278228/230766778-3c0ff286-9a33-4827-874f-db22233f2a2d.png)
+<p align="center" width="100%"><img width="70%" src="https://user-images.githubusercontent.com/130278228/230766778-3c0ff286-9a33-4827-874f-db22233f2a2d.png"></p>
+
 
 ### 4. Add new VPN connection profile to our mobile devices
 
@@ -101,7 +110,8 @@
 
 > Incase you need more guidance on this step. Log into CloudConnexa dashboard, go to Documentation > Get Connected
 
-![image](https://user-images.githubusercontent.com/130278228/230768058-c88584b5-64cb-4699-bc68-9711100d105a.png)
+<p align="center" width="100%"><img width="70%" src="https://user-images.githubusercontent.com/130278228/230768058-c88584b5-64cb-4699-bc68-9711100d105a.png"></p>
+
 
 
 > Now for testing, turn off your wifi and ensure mobile data connection is enabled. Try VPN into your home router/network.
