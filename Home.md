@@ -11,6 +11,8 @@
 > pfSense Router<br>
 > pfSense CloudConnexa cloud service account
 
+> As of 2023.04.09, CloudConnexa service is free, for 3 or less active connections, please read their T&Cs for more details.
+
 **Overview**
 
 > The aim is to create a virtual network in CloudConnexa, configure a site-to-site OpenVPN connection between our pfSense router, behind the CGNAT, and the virtual network in CloudConnexa. Config CloudConnexa to route our required network traffic to the pfSense router, then...success! Once CloudConnexa is configured, a url will be provided. This url will replace the static ip address that we normally use to VPN into our network.
